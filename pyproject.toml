@@ -1,0 +1,8 @@
+[project]
+name = 'sqlite-backup-keeper'
+version = '0.1.0'
+description = 'SQLite online backup CLI with integrity checks and retention.'
+authors = [{ name = 'anulya-honey' }]
+requires-python = '>=3.10'
+license = { text = 'MIT' }
+readme = 'README.md'
